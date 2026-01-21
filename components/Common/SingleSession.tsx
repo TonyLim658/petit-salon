@@ -37,8 +37,13 @@ const SingleSession = ({ session }: { session: Session }) => {
               scrolling="no"
               frameBorder="no"
               allow="autoplay"
-              src={audioSrc}
+              // src={audioSrc}
+              src="https://drive.google.com/file/d/1vjJIApOJCurKVWCK-zpYmgOkbQn5cxWJ"
             />
+            // <audio controls>
+            //   <source src="https://drive.google.com/file/d/1vjJIApOJCurKVWCK-zpYmgOkbQn5cxWJ" type="audio/mp3"/>
+            //   Your browser does not support the audio element.
+            // </audio>
           )}
         </div>
         <div className="p-6 sm:p-8 md:px-6 md:py-8 lg:p-8 xl:px-5 xl:py-8 2xl:p-8">
